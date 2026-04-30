@@ -97,6 +97,6 @@ python main.py
 
 ---
 
-## 👨‍🎓 Student Note
-
-This implementation is done in a simple and understandable manner for academic purposes. The focus is on learning SVM optimization and analyzing performance across multiple samples.
+## 👨‍🎓 Student Details
+Name - Manmeet Singh 
+Roll no - 102317039
