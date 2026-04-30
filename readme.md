@@ -98,5 +98,5 @@ python main.py
 ---
 
 ## 👨‍🎓 Student Details
-Name - Manmeet Singh 
+Name - Manmeet Singh
 Roll no - 102317039
